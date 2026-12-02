@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "referral",
+    "clinic notes",
+    "insurance card",
+    "lab printout"
+  ],
+  "picked": [
+    "referral",
+    "clinic notes",
+    "insurance card"
+  ]
+}
